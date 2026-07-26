@@ -1,0 +1,215 @@
+/* ===== 智学伴 · 基础样式 ===== */
+
+* {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* 悬停动效 */
+.hover-lift {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.hover-lift:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+}
+
+/* Logo 渐变色 */
+.logo-gradient {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* 视图切换 */
+.view-container {
+    transition: opacity 0.2s;
+}
+.view-hidden {
+    display: none !important;
+}
+
+/* 导航标签 */
+.nav-tab {
+    position: relative;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+.nav-tab::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%) scaleX(0);
+    width: 80%;
+    height: 2.5px;
+    border-radius: 999px;
+    background: #6366f1;
+    transition: transform 0.2s;
+}
+.nav-tab:hover {
+    color: #4f46e5;
+}
+.nav-tab.active {
+    color: #4f46e5;
+    font-weight: 600;
+}
+.nav-tab.active::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+/* Mermaid 容器 */
+.mermaid-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+    background: #fafafa;
+    padding: 16px;
+}
+
+/* 图表容器 */
+.chart-container {
+    position: relative;
+    height: 220px;
+    width: 100%;
+}
+
+/* 题号导航 */
+.q-nav-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+}
+.q-nav-item {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+    background: #fff;
+}
+.q-nav-item:hover {
+    border-color: #6366f1;
+    transform: scale(1.05);
+}
+.q-nav-item.answered {
+    background: #6366f1;
+    color: #fff;
+    border-color: #6366f1;
+}
+.q-nav-item.current {
+    border-color: #f59e0b;
+    border-width: 2.5px;
+    box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+}
+.q-nav-item.flagged {
+    background: #fef3c7;
+    border-color: #f59e0b;
+}
+
+/* 选项 */
+.q-option {
+    transition: all 0.15s;
+    cursor: pointer;
+    border: 1.5px solid #e2e8f0;
+}
+.q-option:hover {
+    border-color: #6366f1;
+    background: #f8fafc;
+}
+.q-option.selected {
+    border-color: #6366f1;
+    background: #eef2ff;
+}
+.q-option.selected .q-radio {
+    background: #6366f1;
+    border-color: #6366f1;
+    color: #fff;
+}
+.q-radio {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid #cbd5e1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* 考试计时器 */
+.exam-timer {
+    font-variant-numeric: tabular-nums;
+}
+
+/* 知识点标签 */
+.knowledge-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* AI 分析脉冲动画 */
+@keyframes analyzing-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+.analyzing-pulse {
+    animation: analyzing-pulse 1.2s ease-in-out infinite;
+}
+
+/* 错题列表滚动 */
+.error-list-scroll {
+    max-height: 400px;
+    overflow-y: auto;
+}
+.error-list-scroll::-webkit-scrollbar {
+    width: 4px;
+}
+.error-list-scroll::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 8px;
+}
+
+/* 紧急程度点 */
+.urgency-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* 统计卡片 */
+.stat-card {
+    transition: all 0.2s;
+}
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px -8px rgba(0, 0, 0, 0.08);
+}
+
+/* 动态头像 */
+.feed-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
+    flex-shrink: 0;
+}

@@ -1,0 +1,184 @@
+{
+  "leaderboard": [
+    {
+      "name": "王芳",
+      "avatar": "👨‍🎓",
+      "color": "#ec4899",
+      "hours": 47.2,
+      "errors_solved": 37,
+      "progress": 49.6,
+      "trend": "→"
+    },
+    {
+      "name": "李华",
+      "avatar": "👩‍🎓",
+      "color": "#8b5cf6",
+      "hours": 42.2,
+      "errors_solved": 37,
+      "progress": 49.6,
+      "trend": "↑"
+    },
+    {
+      "name": "陈雪",
+      "avatar": "👩‍🔬",
+      "color": "#14b8a6",
+      "hours": 42.2,
+      "errors_solved": 37,
+      "progress": 49.6,
+      "trend": "↑"
+    },
+    {
+      "name": "刘洋",
+      "avatar": "🧑‍🏫",
+      "color": "#06b6d4",
+      "hours": 41.2,
+      "errors_solved": 31,
+      "progress": 41.6,
+      "trend": "↓"
+    },
+    {
+      "name": "张明",
+      "avatar": "🧑‍💻",
+      "color": "#6366f1",
+      "hours": 37.2,
+      "errors_solved": 37,
+      "progress": 49.6,
+      "trend": "↑"
+    },
+    {
+      "name": "赵磊",
+      "avatar": "👨‍💻",
+      "color": "#f97316",
+      "hours": 37.2,
+      "errors_solved": 37,
+      "progress": 49.6,
+      "trend": "↑"
+    },
+    {
+      "name": "吴婷",
+      "avatar": "👩‍💻",
+      "color": "#e11d48",
+      "hours": 36.2,
+      "errors_solved": 31,
+      "progress": 41.6,
+      "trend": "↑"
+    },
+    {
+      "name": "周杰",
+      "avatar": "👨‍🔬",
+      "color": "#84cc16",
+      "hours": 31.2,
+      "errors_solved": 31,
+      "progress": 41.6,
+      "trend": "↑"
+    }
+  ],
+  "feed": [
+    {
+      "name": "张明",
+      "avatar": "🧑‍💻",
+      "color": "#6366f1",
+      "activity": "完成了「数据结构」模拟卷 · 得分 82 分",
+      "time": "3 分钟前"
+    },
+    {
+      "name": "李华",
+      "avatar": "👩‍🎓",
+      "color": "#8b5cf6",
+      "activity": "攻克了「二叉树遍历」薄弱点 🎉",
+      "time": "18 分钟前"
+    },
+    {
+      "name": "王芳",
+      "avatar": "👨‍🎓",
+      "color": "#ec4899",
+      "activity": "连续学习 7 天达成 🔥",
+      "time": "33 分钟前"
+    },
+    {
+      "name": "赵磊",
+      "avatar": "👨‍💻",
+      "color": "#f97316",
+      "activity": "分享了「线性代数」笔记",
+      "time": "48 分钟前"
+    },
+    {
+      "name": "陈雪",
+      "avatar": "👩‍🔬",
+      "color": "#14b8a6",
+      "activity": "组队完成了「计算机网络」专项练习",
+      "time": "1 小时前"
+    },
+    {
+      "name": "刘洋",
+      "avatar": "🧑‍🏫",
+      "color": "#06b6d4",
+      "activity": "在「操作系统」错题本中解决了 5 道错题",
+      "time": "1 小时前"
+    },
+    {
+      "name": "周杰",
+      "avatar": "👨‍🔬",
+      "color": "#84cc16",
+      "activity": "获得了「早起学习」徽章 🌅",
+      "time": "1 小时前"
+    },
+    {
+      "name": "吴婷",
+      "avatar": "👩‍💻",
+      "color": "#e11d48",
+      "activity": "发起了「高数极限」学习小组邀请",
+      "time": "1 小时前"
+    },
+    {
+      "name": "张明",
+      "avatar": "🧑‍💻",
+      "color": "#6366f1",
+      "activity": "完成了「英语阅读」打卡第 30 天",
+      "time": "2 小时前"
+    },
+    {
+      "name": "李华",
+      "avatar": "👩‍🎓",
+      "color": "#8b5cf6",
+      "activity": "在「政治」模考中取得 78 分好成绩",
+      "time": "2 小时前"
+    },
+    {
+      "name": "王芳",
+      "avatar": "👨‍🎓",
+      "color": "#ec4899",
+      "activity": "完成了「数据结构」模拟卷 · 得分 82 分",
+      "time": "2 小时前"
+    },
+    {
+      "name": "赵磊",
+      "avatar": "👨‍💻",
+      "color": "#f97316",
+      "activity": "攻克了「二叉树遍历」薄弱点 🎉",
+      "time": "2 小时前"
+    }
+  ],
+  "teams": [
+    {
+      "name": "408 考研冲刺组",
+      "members": 5,
+      "max_members": 8,
+      "desc": "专注于计算机专业课复习"
+    },
+    {
+      "name": "高数刷题小分队",
+      "members": 3,
+      "max_members": 6,
+      "desc": "每天一起刷高数，互相批改"
+    },
+    {
+      "name": "英语阅读打卡组",
+      "members": 4,
+      "max_members": 10,
+      "desc": "每天一篇英语阅读，打卡监督"
+    }
+  ],
+  "my_rank": 1,
+  "my_hours": 33.0
+}

@@ -1,0 +1,254 @@
+{
+  "score_history": [
+    {
+      "week_label": "第1周",
+      "score": 17.0,
+      "date": "2026-06-14T17:03:42.764183"
+    },
+    {
+      "week_label": "第2周",
+      "score": 17.0,
+      "date": "2026-06-14T17:03:42.764183"
+    }
+  ],
+  "predicted_score": 17.0,
+  "mastery": {
+    "数据结构": 20,
+    "计算机网络": 70.0,
+    "操作系统": 70.0,
+    "计算机组成原理": 70.0,
+    "高等数学": 70.0,
+    "线性代数": 70.0,
+    "概率论": 70.0,
+    "英语": 70.0,
+    "政治": 70.0
+  },
+  "forgetting_curve": [
+    {
+      "day": 0,
+      "retention": 100.0,
+      "is_review_day": false
+    },
+    {
+      "day": 1,
+      "retention": 86.7,
+      "is_review_day": false
+    },
+    {
+      "day": 2,
+      "retention": 75.1,
+      "is_review_day": false
+    },
+    {
+      "day": 3,
+      "retention": 65.1,
+      "is_review_day": false
+    },
+    {
+      "day": 4,
+      "retention": 56.5,
+      "is_review_day": false
+    },
+    {
+      "day": 5,
+      "retention": 49.0,
+      "is_review_day": false
+    },
+    {
+      "day": 6,
+      "retention": 42.4,
+      "is_review_day": false
+    },
+    {
+      "day": 7,
+      "retention": 47.8,
+      "is_review_day": true
+    },
+    {
+      "day": 8,
+      "retention": 44.2,
+      "is_review_day": false
+    },
+    {
+      "day": 9,
+      "retention": 39.9,
+      "is_review_day": false
+    },
+    {
+      "day": 10,
+      "retention": 36.0,
+      "is_review_day": false
+    },
+    {
+      "day": 11,
+      "retention": 32.5,
+      "is_review_day": false
+    },
+    {
+      "day": 12,
+      "retention": 29.4,
+      "is_review_day": false
+    },
+    {
+      "day": 13,
+      "retention": 26.5,
+      "is_review_day": false
+    },
+    {
+      "day": 14,
+      "retention": 31.2,
+      "is_review_day": true
+    },
+    {
+      "day": 15,
+      "retention": 33.5,
+      "is_review_day": false
+    },
+    {
+      "day": 16,
+      "retention": 31.2,
+      "is_review_day": false
+    },
+    {
+      "day": 17,
+      "retention": 29.0,
+      "is_review_day": false
+    },
+    {
+      "day": 18,
+      "retention": 26.9,
+      "is_review_day": false
+    },
+    {
+      "day": 19,
+      "retention": 25.0,
+      "is_review_day": false
+    },
+    {
+      "day": 20,
+      "retention": 23.3,
+      "is_review_day": false
+    },
+    {
+      "day": 21,
+      "retention": 28.1,
+      "is_review_day": true
+    },
+    {
+      "day": 22,
+      "retention": 31.8,
+      "is_review_day": false
+    },
+    {
+      "day": 23,
+      "retention": 30.2,
+      "is_review_day": false
+    },
+    {
+      "day": 24,
+      "retention": 28.7,
+      "is_review_day": false
+    },
+    {
+      "day": 25,
+      "retention": 27.2,
+      "is_review_day": false
+    },
+    {
+      "day": 26,
+      "retention": 25.8,
+      "is_review_day": false
+    },
+    {
+      "day": 27,
+      "retention": 24.5,
+      "is_review_day": false
+    },
+    {
+      "day": 28,
+      "retention": 23.3,
+      "is_review_day": false
+    },
+    {
+      "day": 29,
+      "retention": 22.1,
+      "is_review_day": false
+    },
+    {
+      "day": 30,
+      "retention": 21.0,
+      "is_review_day": false
+    }
+  ],
+  "alert_count": 1,
+  "weak_chapters": [
+    "数据结构"
+  ],
+  "future_scores": [
+    {
+      "label": "预测第3周",
+      "pred": 17.0,
+      "lower": 17.0,
+      "upper": 17.0
+    },
+    {
+      "label": "预测第4周",
+      "pred": 17.0,
+      "lower": 17.0,
+      "upper": 17.0
+    },
+    {
+      "label": "预测第5周",
+      "pred": 17.0,
+      "lower": 17.0,
+      "upper": 17.0
+    },
+    {
+      "label": "预测第6周",
+      "pred": 17.0,
+      "lower": 17.0,
+      "upper": 17.0
+    }
+  ],
+  "suggestions": [
+    {
+      "priority": "high",
+      "icon": "🔴",
+      "title": "紧急复习提醒",
+      "desc": "检测到 1 个知识点章节即将遗忘（数据结构），建议今天立即安排复习",
+      "action": "前往错题本"
+    },
+    {
+      "priority": "high",
+      "icon": "📖",
+      "title": "薄弱知识点突破",
+      "desc": "数据结构 掌握度仅 20%，建议集中 2-3 天专项突破",
+      "action": "开始练习"
+    },
+    {
+      "priority": "medium",
+      "icon": "🔄",
+      "title": "间隔复习计划",
+      "desc": "根据 Ebbinghaus 遗忘曲线，建议在第 1、3、7、14、30 天进行 5 轮间隔复习，记忆效率最高",
+      "action": "查看计划"
+    },
+    {
+      "priority": "low",
+      "icon": "📊",
+      "title": "模拟考建议",
+      "desc": "建议每周至少进行一次全真模拟考试，检测阶段性学习成果，及时调整复习策略",
+      "action": "出考题"
+    },
+    {
+      "priority": "low",
+      "icon": "🧘",
+      "title": "学习状态优化",
+      "desc": "研究表明，每学习 50 分钟休息 10 分钟的效率最高。建议使用番茄工作法保持专注",
+      "action": "了解"
+    }
+  ],
+  "total_knowledge_points": 61,
+  "mastered_count": 39,
+  "score_history_last": 17.0,
+  "score_history_prev": 17.0
+}

@@ -1,0 +1,46 @@
+# ============================================
+# 智学伴 · 考研学习助手 - Docker Compose
+# ============================================
+# 使用方式：
+#   1. 设置 API Key（可选）：
+#      $env:DEEPSEEK_API_KEY="sk-xxx"  (Windows PowerShell)
+#      或 export DEEPSEEK_API_KEY="sk-xxx"  (Linux/Mac)
+#
+#   2. 启动服务：
+#      docker-compose up -d
+#
+#   3. 查看日志：
+#      docker-compose logs -f
+#
+#   4. 停止服务：
+#      docker-compose down
+# ============================================
+
+version: '3.8'
+
+services:
+  backend:
+    build: .
+    container_name: zhixueban-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      # 数据持久化（考试记录、错题本、复习计划等）
+      - ./backend/data:/app/backend/data
+      # 上传文件存储
+      - ./data:/app/data
+    environment:
+      # LLM API 配置（从宿主机环境变量读取）
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY:-}
+      # LLM 提供商：deepseek / qwen
+      - LLM_PROVIDER=${LLM_PROVIDER:-deepseek}
+      # Python 环境
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    # 资源限制
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+        reservations:
+          memory: 256M

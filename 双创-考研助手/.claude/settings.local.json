@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($lines = Get-Content \"d:\\\\双创-考研助手\\\\index\\(1\\).html\"; $inMainScript = $false; $lineNum = 0; foreach \\($line in $lines\\) { $lineNum++; if \\($line -match '<script>$' -and $lineNum -gt 800\\) { $inMainScript = $true; Write-Host \"Script starts at line $lineNum\"; continue }; if \\($inScript -and $line -match '</script>'\\) { Write-Host \"Script ends at line $lineNum\"; $inMainScript = $false; break }; if \\($inMainScript\\) { if \\($line -match '\\\\bawait\\\\b'\\) { $trimmed = $line.Trim\\(\\); Write-Host \"Line $lineNum`: $trimmed\" } } })"
+    ]
+  }
+}

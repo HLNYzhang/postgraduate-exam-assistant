@@ -1,0 +1,35 @@
+# ============================================
+# Docker 构建忽略文件
+# ============================================
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# 数据（在容器中用 volume 挂载，不打包进镜像）
+backend/data/
+data/
+*.db
+
+# 文档和项目文件
+*.md
+*.docx
+项目评估与优化建议书.md
+答辩模板.md
+
+# IDE/系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# 环境变量
+.env
+.env.local
